@@ -1,0 +1,25 @@
+1. User enters a URL in the browser (or clicks a link)
+2. Browser will take that URL to DNS and see where the IP address of the server is
+= distributed, not a single server
+3. Browser will send a request to the IP address where the server lives
+
+4. that server may send an html page and that html page might have javascript connected and when user interacts the javascript has event listeners and interprets and asks the browser to send http request to the server to handle that interaction. 
+= JavaScript does not interpret the interaction first
+= The browser detects the interaction, then JavaScript reacts
+
+
+
+
+Browser = a program that
+
+- sends HTTP requests
+
+- receives HTTP responses
+
+- parses and renders HTML/CSS
+
+- executes JavaScript
+
+- listens for user interactions
+
+

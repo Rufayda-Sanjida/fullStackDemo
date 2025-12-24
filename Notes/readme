@@ -1,0 +1,65 @@
+Browser
+  ↓ HTTP request
+Server
+  ↓ runs some code
+Response (HTML / JSON / files)
+
+
+
+Phase 0 — Project Goal (Concrete)
+
+I will build: A simple full-stack website (This covers 90% of real web apps.)
+
+- Home page
+
+- User registration
+
+- Login / logout
+
+- Protected dashboard
+
+- Database-backed users
+
+
+Folder structure:
+
+flask_app/
+│
+├── app/
+│   ├── __init__.py        # app factory
+│   ├── routes.py          # URL routes
+│   ├── models.py          # database models
+│   ├── forms.py           # forms (optional)
+│   ├── extensions.py      # db, login manager
+│   │
+│   ├── templates/         # HTML (Jinja2)
+│   │   ├── base.html
+│   │   ├── home.html
+│   │   ├── login.html
+│   │   └── dashboard.html
+│   │
+│   └── static/            # CSS, JS, images
+│       ├── css/
+│       │   └── style.css
+│       └── js/
+│           └── main.js
+│
+├── migrations/            # DB migrations (later)
+│
+├── config.py              # configuration
+├── run.py                 # entry point
+├── requirements.txt
+└── venv/
+
+
+
+
+import [moduleName]
+from [moduleName] import [functionName]
+
+
+A Module in python is anything that can be used in another code, anything you Can import:
+- a python file : 
+- folder with init file  : (package module)
+- system modules : (installed modules)
+

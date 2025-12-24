@@ -1,0 +1,34 @@
+1. made python env
+
+2. Install dependencies: 
+= flask flask-sqlalchemy flask-login flask-wtf
+
+3. Save themd 
+= pip freeze > requirements.txt
+= pip freeze = lists all the packages in the current env 
+= > requirements.txt = Take whatever is printed to the terminal and write it into a file instead
+
+
+4. Make Run.py
+- you make an instance by calling the function sitting in APP/__init__.py
+
+5. Make App/__init__.py
+=  this file has function that makes flask app, and congifures things and adds extensions
+= this is factory pattern because you can run the function many times and get many instances of it
+
+- Function above makes an instance of flask application 
+
+    = Creates the app
+
+    = Applies configuration
+
+    = Attaches extensions (db, login)
+
+    = Registers routes (via blueprints)
+
+    = Returns the finished app
+
+- Factory pattern since i can make many instances of the flask application by running the above function 
+
+
+6.  Extensions
